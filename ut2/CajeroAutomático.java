@@ -1,7 +1,7 @@
 class CuentaBancaria{
-    private static int saldo = 1000;
+    private int saldo = 1000;
 
-   public static synchronized void sacarDinero(String nombre,int importe){
+   public synchronized void sacarDinero(String nombre,int importe){
     if(saldo<importe){
         System.out.println(nombre +" no puede sacar " + importe+ " no hay saldo");
     }else{
@@ -18,7 +18,7 @@ class CuentaBancaria{
 
    }
 
-   public static synchronized void IngresarDinero(String nombre,int importe){
+   public synchronized void IngresarDinero(String nombre,int importe){
     System.out.println(nombre +" ingresa "+ importe);
     saldo+=importe;
     System.out.println("saldo actual "+ saldo);
